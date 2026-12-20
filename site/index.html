@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>即死コンボ努力ランキング</title>
+<meta name="description" content="その即死、キャラ性能か、プレイヤーの努力か。スマブラSPの即死コンボを努力指数で並べる、みんなで作るランキング。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">スマブラSP ／ 非公式・オープンソース</p>
+    <h1>即死コンボ<br class="sp">努力ランキング</h1>
+    <p class="lede">「キャラが強いんじゃない、俺の努力だ」を数字で。<br>始動が当たったあと、最後まで完走するのにどれだけ努力が要るかだけを測ります。</p>
+    <nav class="links">
+      <a href="#ranking">ランキング</a>
+      <a href="#formula">計算式</a>
+      <a id="repo-link" href="#">投票・追加する（GitHub）</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="ranking">
+    <div class="section-head">
+      <h2>ランキング</h2>
+      <p class="meta" id="meta"></p>
+    </div>
+
+    <details class="weights">
+      <summary>重みを変えて並べ替える</summary>
+      <div id="sliders" class="sliders"></div>
+      <button type="button" id="reset">既定の重みに戻す</button>
+    </details>
+
+    <ol id="list" class="list"></ol>
+  </section>
+
+  <section id="formula">
+    <h2>計算式</h2>
+    <p class="formula">努力指数 = 100 × (0.25<b>P</b> + 0.20<b>D</b> + 0.20<b>A</b> + 0.20<b>T</b> + 0.15<b>R</b>) ÷ 10</p>
+    <div class="axes-doc">
+      <div><span class="k">P</span><h3>入力精度</h3><p>いちばん厳しい入力の猶予。1F→10、2F→7.5、4F→5、8F→2.5。猶予が2倍になるごとに同じだけ易しくなる対数換算。</p><small>客観値（フレーム）</small></div>
+      <div><span class="k">D</span><h3>精密入力の密度</h3><p>猶予3F以下の入力が続く回数。10×(1−e<sup>−n/5</sup>)。3回→4.5、12回→9.1。</p><small>客観値（回数）</small></div>
+      <div><span class="k">A</span><h3>対応力</h3><p>ベク変・重さ・位置・%による分岐をどれだけ読み分けるか。</p><small>投票（0〜10）</small></div>
+      <div><span class="k">T</span><h3>習得時間</h3><p>トレモで成功率50%に届くまでの時間。対数換算で300時間→10。</p><small>投票（時間）</small></div>
+      <div><span class="k">R</span><h3>実戦再現</h3><p>対人・大会の緊張下で、トレモ並みに決める難しさ。</p><small>投票（0〜10）</small></div>
+    </div>
+    <p>投票は1人1ファイル。少人数の極端な票で順位が暴れないよう、<b>中央値</b>を使い、初期推定を2票ぶんの事前値として混ぜます（ベイズ縮約）。始動の当てやすさや火力（＝キャラパワー側）は、あえて測りません。詳しくは <a id="method-link" href="#">METHODOLOGY.md</a>。</p>
+    <table class="reltable">
+      <tr><th>推定</th><td>投票0人、またはフレーム値に出典がない</td></tr>
+      <tr><th>暫定</th><td>投票1〜4人、フレーム値に出典あり</td></tr>
+      <tr><th>確定</th><td>投票5人以上、フレーム値に出典あり</td></tr>
+    </table>
+  </section>
+
+  <section id="join" class="join">
+    <h2>ランキングに参加する</h2>
+    <ol>
+      <li><b>投票する</b>：<code>data/ratings/あなたのGitHubID.json</code> を作って PR。</li>
+      <li><b>フレーム値を直す</b>：<code>data/combos/</code> の値を出典つきで直して PR。</li>
+      <li><b>コンボを追加する</b>：新しいファイルを <code>data/combos/</code> に追加して PR。</li>
+    </ol>
+    <p>PR は自動で検証され、マージされるとこのページが更新されます。</p>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>非公式のファンプロジェクトです。任天堂・関係各社とは関係ありません。キャラクター名・技名は各権利者に帰属します。</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

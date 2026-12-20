@@ -1,0 +1,14 @@
+{
+  "id": "peach-float-carry",
+  "game": "SP",
+  "fighter": "ピーチ",
+  "name": "浮遊キャンセル空中攻撃で崖外へ運ぶルート",
+  "starter": "浮遊空中攻撃",
+  "start_percent": 0,
+  "summary": "浮遊からの空中攻撃を低い位置で連続して当て続け、崖外まで運んで撃墜する。浮遊の高さ管理と相手のずらしへの追従が求められる。",
+  "conditions": ["相手のずらしで追い方が変わる", "崖までの距離で締めが変わる"],
+  "frame": { "min_window": 4, "tight_inputs": 6, "estimated": true },
+  "confidence": "medium",
+  "game_version": "13.0.x",
+  "sources": []
+}

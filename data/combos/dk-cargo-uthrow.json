@@ -1,0 +1,14 @@
+{
+  "id": "dk-cargo-uthrow",
+  "game": "SP",
+  "fighter": "ドンキーコング",
+  "name": "リフトアップ上投げ → 上空中攻撃",
+  "starter": "掴み（リフトアップ）",
+  "start_percent": 30,
+  "summary": "リフトアップから上投げし、上空中攻撃で追撃して撃墜を狙う。入力は簡単で、ステージの台や相手の%で決まりやすさが変わる。キャラパワー寄りの比較用。",
+  "conditions": ["台のあるステージで決まりやすい", "相手の%で繋がりが変わる"],
+  "frame": { "min_window": 8, "tight_inputs": 0, "estimated": true },
+  "confidence": "medium",
+  "game_version": "13.0.x",
+  "sources": []
+}

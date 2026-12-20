@@ -1,0 +1,14 @@
+{
+  "id": "ice-climbers-handoff",
+  "game": "SP",
+  "fighter": "アイスクライマー",
+  "name": "ハンドオフ掴み連（デシンク）",
+  "starter": "掴み",
+  "start_percent": 0,
+  "summary": "ポポとナナを意図的にずらして動かし（デシンク）、掴みを交互に受け渡し続けて撃墜まで運ぶ。ナナの位置と状態を常に管理する必要がある。",
+  "conditions": ["ナナが生存していて近くにいる", "相手の重さで猶予が変わる"],
+  "frame": { "min_window": 2, "tight_inputs": 14, "estimated": true },
+  "confidence": "high",
+  "game_version": "13.0.x",
+  "sources": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "bayonetta-ladder",
+  "game": "SP",
+  "fighter": "ベヨネッタ",
+  "name": "はしごコンボ（ウィッチツイスト・アフターバーナーキック）",
+  "starter": "空中攻撃 / 上必殺技",
+  "start_percent": 0,
+  "summary": "空中ジャンプ・ウィッチツイスト・アフターバーナーキックを組み合わせて上へ運び、撃墜する。入力の猶予より、相手のベク変・ずらしを見て分岐する判断が重い。",
+  "conditions": ["相手のベク変・ずらしで分岐", "相手の重さ・落下速度で繋がり方が変わる"],
+  "frame": { "min_window": 5, "tight_inputs": 3, "estimated": true },
+  "confidence": "medium",
+  "game_version": "13.0.x",
+  "sources": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "kazuya-ewgf-loop",
+  "game": "SP",
+  "fighter": "カズヤ",
+  "name": "最速風神拳を軸にした撃墜ルート",
+  "starter": "最速風神拳 ほか",
+  "start_percent": 0,
+  "summary": "猶予1Fの最速風神拳を何度も挟んで%を稼ぎ、撃墜まで繋ぐ。コマンド入力と1F入力を同時に求められる。",
+  "conditions": ["相手の%と重さで繋がる回数が変わる", "位置（崖際かどうか）で締めが変わる"],
+  "frame": { "min_window": 1, "tight_inputs": 5, "estimated": true },
+  "confidence": "high",
+  "game_version": "13.0.x",
+  "sources": []
+}

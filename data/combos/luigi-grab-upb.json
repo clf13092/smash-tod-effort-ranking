@@ -1,0 +1,14 @@
+{
+  "id": "luigi-grab-upb",
+  "game": "SP",
+  "fighter": "ルイージ",
+  "name": "掴み始動 → 空中攻撃 → ファイアジャンプパンチ",
+  "starter": "掴み",
+  "start_percent": 20,
+  "summary": "掴みから投げ、空中攻撃を数回繋いで上必殺技で撃墜する準即死ルート。入力は比較的やさしく、相手のベク変を見て追う方向を決めるのが中心。",
+  "conditions": ["相手のベク変で追う方向が変わる", "撃墜できる%は相手の重さで変わる"],
+  "frame": { "min_window": 6, "tight_inputs": 1, "estimated": true },
+  "confidence": "medium",
+  "game_version": "13.0.x",
+  "sources": []
+}

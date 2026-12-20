@@ -1,0 +1,12 @@
+{
+  "rater": "_baseline",
+  "note": "初期推定値。投票2票ぶんの事前値として扱われ、みんなの投票が増えるほど影響が小さくなる。",
+  "ratings": {
+    "ice-climbers-handoff": { "adaptation": 7, "practice_hours": 200, "pressure": 9 },
+    "kazuya-ewgf-loop":     { "adaptation": 6, "practice_hours": 150, "pressure": 9 },
+    "bayonetta-ladder":     { "adaptation": 9, "practice_hours": 80,  "pressure": 6 },
+    "peach-float-carry":    { "adaptation": 7, "practice_hours": 100, "pressure": 7 },
+    "luigi-grab-upb":       { "adaptation": 5, "practice_hours": 15,  "pressure": 4 },
+    "dk-cargo-uthrow":      { "adaptation": 3, "practice_hours": 5,   "pressure": 3 }
+  }
+}
